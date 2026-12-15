@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -52,6 +53,16 @@
     }
     button:disabled { opacity: .6; cursor: wait; }
     #status { text-align: center; margin: 18px 0; line-height: 1.7; }
+    #quota {
+      text-align: center;
+      margin: 15px 0;
+      padding: 12px;
+      background: #eef4ff;
+      color: #254c9b;
+      border-radius: 10px;
+      font-weight: bold;
+      line-height: 1.7;
+    }
     #result { display: none; margin-top: 20px; }
     #preview {
       display: block;
@@ -71,6 +82,10 @@
       اكتب وصف الصورة التي تريد إنشاءها، ودع الذكاء الاصطناعي يحول فكرتك إلى صورة.
     </p>
 
+    <div id="quota" aria-live="polite">
+      الحصة اليومية: 5 صور لكل زائر.
+    </div>
+
     <label for="prompt">صف الصورة التي تريد إنشاءها:</label>
     <textarea id="prompt" maxlength="2048"
       placeholder="مثال: منزل ريفي جميل وسط الطبيعة، أشجار خضراء، إضاءة شروق الشمس، تصوير واقعي..."></textarea>
@@ -86,7 +101,7 @@
     </section>
 
     <p class="note">
-      قد يستغرق إنشاء الصورة بعض الوقت. كل عملية توليد قد تستهلك جزءاً من حصة خدمة توليد الصور.
+      قد يستغرق إنشاء الصورة بعض الوقت. الحد اليومي هو 5 صور لكل زائر.
     </p>
     <p style="text-align:center">
       <a href="index.html">العودة إلى الصفحة الرئيسية</a>
@@ -97,6 +112,7 @@
     const promptInput = document.getElementById("prompt");
     const generateBtn = document.getElementById("generateBtn");
     const statusText = document.getElementById("status");
+    const quotaText = document.getElementById("quota");
     const result = document.getElementById("result");
     const preview = document.getElementById("preview");
     const downloadBtn = document.getElementById("downloadBtn");
@@ -119,6 +135,22 @@
       }
 
       return visitorId;
+    }
+
+    function updateQuota(data) {
+      if (
+        typeof data.remaining === "number" &&
+        typeof data.limit === "number"
+      ) {
+        quotaText.textContent =
+          "المتبقي اليوم: " + data.remaining +
+          " من أصل " + data.limit + " صور.";
+
+        if (data.remaining <= 0) {
+          quotaText.textContent = "لقد استهلكت حصتك اليومية. حاول مجدداً غداً.";
+          generateBtn.disabled = true;
+        }
+      }
     }
 
     generateBtn.addEventListener("click", async () => {
@@ -147,6 +179,10 @@
 
         const data = await response.json();
 
+        if (typeof data.remaining === "number") {
+          updateQuota(data);
+        }
+
         if (!response.ok) {
           throw new Error(data.error || "تعذر إنشاء الصورة.");
         }
@@ -159,10 +195,16 @@
         downloadBtn.href = data.dataURI;
         result.style.display = "block";
         statusText.textContent = "تم إنشاء الصورة بنجاح!";
+
       } catch (error) {
         statusText.textContent = "حدث خطأ: " + error.message;
+
       } finally {
-        generateBtn.disabled = false;
+        if (quotaText.textContent.includes("استهلكت حصتك اليومية")) {
+          generateBtn.disabled = true;
+        } else {
+          generateBtn.disabled = false;
+        }
         generateBtn.textContent = "إنشاء الصورة";
       }
     });
