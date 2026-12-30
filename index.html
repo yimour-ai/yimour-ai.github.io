@@ -1,588 +1,954 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
-
 <meta charset="UTF-8">
-
-<script async
-  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4566413972220783"
-  crossorigin="anonymous"></script>
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>عالم الذكاء الاصطناعي | مقالات AI وأدوات الذكاء الاصطناعي بالعربية</title>
-<meta name="description" content="اكتشف أحدث مقالات الذكاء الاصطناعي وأفضل أدوات AI المجانية، مع شروحات وأخبار وتقنيات حديثة باللغة العربية.">
+<title>عالم الذكاء الاصطناعي | مقالات وأدوات AI بالعربية</title>
+<meta name="description" content="اكتشف عالم الذكاء الاصطناعي بالعربية: مقالات تعليمية، أخبار حديثة، أدوات مجانية، مولد الصور والبرومبتات، وشروحات للمبتدئين.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://yimour-ai.github.io/">
-  <meta property="og:image" content="https://yimour-ai.github.io/favicon.png">
+
+<meta property="og:type" content="website">
 <meta property="og:title" content="عالم الذكاء الاصطناعي">
-<meta property="og:description" content="اكتشف أحدث مقالات الذكاء الاصطناعي وأفضل أدوات AI المجانية بالعربية">
+<meta property="og:description" content="مقالات تعليمية وأدوات الذكاء الاصطناعي باللغة العربية.">
+<meta property="og:url" content="https://yimour-ai.github.io/">
+<meta property="og:image" content="https://yimour-ai.github.io/logo.webp">
+<meta property="og:locale" content="ar_AR">
 
-<style>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="عالم الذكاء الاصطناعي">
+<meta name="twitter:description" content="اكتشف المقالات والأدوات التعليمية في عالم الذكاء الاصطناعي.">
+<meta name="twitter:image" content="https://yimour-ai.github.io/logo.webp">
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
-
-body{
-font-family:Arial,sans-serif;
-background:#f5f5f5;
-color:#222;
-line-height:1.8;
-}
-
-nav{
-background:#1e40af;
-padding:15px;
-text-align:center;
-}
-
-nav a{
-color:#fff;
-text-decoration:none;
-margin:10px;
-font-weight:bold;
-}
-
-header{
-background:linear-gradient(180deg,#2563eb,#1d4ed8);
-color:#fff;
-text-align:center;
-padding:50px 20px 45px;
-}
-
-.logo-3d{
-width:130px;
-height:130px;
-margin:0 auto 18px;
-border-radius:50%;
-background:linear-gradient(145deg,#ffb877,#ff8a1e 55%,#e6690a);
-box-shadow:
-0 10px 0 #c9550a,
-0 16px 25px rgba(0,0,0,.35),
-inset 0 4px 8px rgba(255,255,255,.55),
-inset 0 -8px 12px rgba(0,0,0,.25);
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:60px;
-transform:perspective(500px) rotateX(6deg);
-}
-
-@media(max-width:480px){
-.logo-3d{
-width:96px;
-height:96px;
-font-size:44px;
-box-shadow:
-0 7px 0 #c9550a,
-0 12px 18px rgba(0,0,0,.35),
-inset 0 3px 6px rgba(255,255,255,.55),
-inset 0 -6px 10px rgba(0,0,0,.25);
-}
-}
-
-header h1{
-font-size:34px;
-margin-bottom:10px;
-}
-
-.search-box{
-text-align:center;
-margin:25px;
-}
-
-.search-box input{
-width:85%;
-max-width:500px;
-padding:12px;
-font-size:16px;
-border:2px solid #2196f3;
-border-radius:30px;
-outline:none;
-}
-
-section{
-padding:30px;
-}
-
-h2{
-text-align:center;
-color:#2563eb;
-margin-bottom:25px;
-}
-
-.card{
-background:#fff;
-width:90%;
-max-width:700px;
-margin:20px auto;
-padding:25px;
-border-radius:12px;
-box-shadow:0 2px 10px rgba(0,0,0,.1);
-text-align:center;
-border:2px solid transparent;
-}
-
-/* كروت المقالات: أزرق فاتح */
-.card-article{
-background:#eef5ff;
-border-color:#bfdbfe;
-}
-
-/* كروت الأدوات الخارجية: أخضر فاتح */
-.card-tool{
-background:#eefcf3;
-border-color:#bbf0cf;
-}
-
-.card h3{
-margin-bottom:15px;
-}
-
-.card p{
-margin-bottom:20px;
-}
-
-.btn{
-display:inline-block;
-padding:12px 25px;
-background:#2563eb;
-color:#fff;
-text-decoration:none;
-border-radius:8px;
-font-weight:bold;
-}
-
-.btn:hover{
-background:#1d4ed8;
-}
-
-.card-tool .btn{
-background:#16a34a;
-}
-
-.card-tool .btn:hover{
-background:#15803d;
-}
-
-footer{
-background:#222;
-color:#fff;
-text-align:center;
-padding:30px;
-margin-top:40px;
-}
-
-footer a{
-color:#fff;
-text-decoration:none;
-margin:0 8px;
-}
-
-#topBtn{
-display:none;
-position:fixed;
-bottom:20px;
-right:20px;
-padding:12px 15px;
-border:none;
-border-radius:50%;
-background:#2563eb;
-color:#fff;
-font-size:20px;
-cursor:pointer;
-z-index:9999;
-box-shadow:0 2px 8px rgba(0,0,0,.3);
-}
-
-</style>
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4566413972220783"
+crossorigin="anonymous"></script>
 
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"WebSite",
-  "name":"عالم الذكاء الاصطناعي",
-  "url":"https://yimour-ai.github.io/",
-  "description":"موقع عربي متخصص في مقالات وأدوات الذكاء الاصطناعي.",
-  "inLanguage":"ar"
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "عالم الذكاء الاصطناعي",
+  "url": "https://yimour-ai.github.io/",
+  "description": "موقع عربي متخصص في مقالات وأدوات الذكاء الاصطناعي.",
+  "inLanguage": "ar"
 }
 </script>
 
+<style>
+:root {
+  --primary: #2563eb;
+  --primary-dark: #173c9c;
+  --navy: #101c3a;
+  --text: #1e293b;
+  --muted: #64748b;
+  --background: #f4f7fc;
+  --white: #ffffff;
+  --border: #e2e8f0;
+  --green: #159957;
+  --shadow: 0 8px 25px rgba(15, 35, 75, .07);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: Arial, Tahoma, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.8;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+
+/* القائمة */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(16, 28, 58, .97);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 3px 15px rgba(0,0,0,.12);
+}
+
+.nav-inner {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.brand {
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  font-size: 14px;
+  font-weight: bold;
+  transition: color .2s;
+}
+
+.nav-links a:hover {
+  color: #93c5fd;
+}
+
+/* الواجهة الرئيسية */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #10234e, #1d4ed8 65%, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 65px 20px 75px;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,.06);
+}
+
+.hero::before {
+  width: 260px;
+  height: 260px;
+  top: -100px;
+  right: -80px;
+}
+
+.hero::after {
+  width: 220px;
+  height: 220px;
+  bottom: -120px;
+  left: -60px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: auto;
+}
+
+.hero-logo {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(255,255,255,.8);
+  box-shadow: 0 8px 25px rgba(0,0,0,.25);
+  margin-bottom: 17px;
+}
+
+.hero h1 {
+  font-size: clamp(27px, 5vw, 42px);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  color: #e0eaff;
+  font-size: 17px;
+  max-width: 650px;
+  margin: 0 auto 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 23px;
+  border-radius: 9px;
+  background: var(--primary);
+  color: white;
+  font-weight: bold;
+  border: 1px solid transparent;
+  transition: transform .2s, background .2s;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-light {
+  background: white;
+  color: var(--primary-dark);
+}
+
+.btn-light:hover {
+  background: #eaf1ff;
+  color: var(--primary-dark);
+}
+
+.btn-green {
+  background: var(--green);
+}
+
+.btn-green:hover {
+  background: #117a46;
+}
+
+/* البحث */
+.search-area {
+  margin: -27px auto 20px;
+  position: relative;
+  z-index: 5;
+  max-width: 650px;
+  width: 90%;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 6px 15px;
+  box-shadow: var(--shadow);
+}
+
+.search-box span {
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+.search-box input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  padding: 12px 5px;
+  font-size: 16px;
+  font-family: inherit;
+  background: transparent;
+  color: var(--text);
+}
+
+/* الأقسام */
+section {
+  padding: 48px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  font-size: 26px;
+  margin-bottom: 7px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* البطاقات */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 23px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 35, 75, .12);
+}
+
+.card h3 {
+  color: var(--navy);
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 19px;
+  flex-grow: 1;
+}
+
+.card .btn {
+  margin-top: auto;
+  font-size: 14px;
+}
+
+.card-article {
+  border-top: 4px solid #60a5fa;
+}
+
+.card-tool {
+  border-top: 4px solid #34b981;
+}
+
+.card-news {
+  border-top: 4px solid #f59e0b;
+}
+
+.tools-section {
+  background: #edf3ff;
+}
+
+.external-section {
+  background: #f0f8f3;
+}
+
+.external-section .card {
+  border-top: 4px solid #34b981;
+}
+
+.articles-section {
+  background: white;
+}
+
+#noResults {
+  display: none;
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  background: white;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+/* التواصل */
+.contact-box {
+  background: linear-gradient(135deg, #10234e, #1d4ed8);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 18px;
+  margin: 25px auto 50px;
+}
+
+.contact-box h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.contact-box p {
+  color: #e0eaff;
+  margin-bottom: 15px;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.contact-links a {
+  color: white;
+  padding: 9px 15px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 8px;
+}
+
+/* التذييل */
+footer {
+  background: #101827;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 32px 15px;
+}
+
+footer p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+footer a {
+  color: #93c5fd;
+  margin: 0 5px;
+}
+
+footer a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* زر الأعلى */
+#topBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 18px;
+  width: 47px;
+  height: 47px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: 0 4px 15px rgba(0,0,0,.25);
+}
+
+/* الهاتف */
+@media(max-width: 800px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nav-inner {
+    justify-content: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 13px;
+  }
+}
+
+@media(max-width: 520px) {
+  .hero {
+    padding: 45px 15px 60px;
+  }
+
+  .hero-logo {
+    width: 95px;
+    height: 95px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 35px 0;
+  }
+
+  .section-heading h2 {
+    font-size: 23px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .nav-inner {
+    gap: 8px;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+}
+</style>
 </head>
 
 <body>
 
 <nav>
-  🏠<a href="index.html">الرئيسية</a>
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">🌐 عالم الذكاء الاصطناعي</a>
+
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="#latest">الأحدث</a>
+      <a href="#tools">أدواتنا</a>
+      <a href="#articles">المقالات</a>
+      <a href="#contact">تواصل معنا</a>
+    </div>
+  </div>
 </nav>
 
 <main>
 
-<header>
+<header class="hero">
+  <div class="hero-content">
+    <img
+      src="logo.webp"
+      alt="شعار عالم الذكاء الاصطناعي"
+      class="hero-logo"
+      width="112"
+      height="112"
+      fetchpriority="high"
+      decoding="async"
+    >
 
-<img src="logo.webp"
-     alt="عالم الذكاء الاصطناعي"
-     width="130"
-     height="130"
-     fetchpriority="high"
-     decoding="async"
-     style="width:130px;height:130px;border-radius:50%;object-fit:cover;">
-<h1>عالم الذكاء الاصطناعي</h1>
+    <h1>اكتشف عالم الذكاء الاصطناعي</h1>
 
-<p>اكتشف أفضل أدوات الذكاء الاصطناعي والمقالات التعليمية في مكان واحد.</p>
+    <p>
+      وجهتك العربية للتعرف على تقنيات الذكاء الاصطناعي،
+      واكتشاف الأدوات الحديثة، وتعلم المهارات الرقمية خطوة بخطوة.
+    </p>
 
+    <div class="hero-buttons">
+      <a href="#articles" class="btn btn-light">اكتشف المقالات</a>
+      <a href="#tools" class="btn">جرّب أدواتنا</a>
+    </div>
+  </div>
 </header>
 
-<div class="search-box">
-<input type="text" id="searchInput" placeholder="🔍 ابحث عن مقال...">
-</div>
-
-<section>
-
-<h2>🆕 آخر التحديثات</h2>
-
-<div class="card card-article">
-  <h3>📰 أخبار الذكاء الاصطناعي</h3>
-  <p>تابع أحدث أخبار وتقنيات الذكاء الاصطناعي والتطورات الجديدة في هذا المجال.</p>
-  <a href="news.html" class="btn">عرض الأخبار</a>
-</div>
-
-  <div class="card card-article">
-  <h3>🧭 منهج شامل لتعلم أساسيات الذكاء الاصطناعي من الصفر</h3>
-  <p>دليل عملي مقسّم إلى 4 مراحل واضحة، مع أفضل الكورسات، فيديوهات يوتيوب، كتب ومقالات لكل مستوى.</p>
-  <a href="article22.html" class="btn">قراءة المقال</a>
+<div class="search-area">
+  <div class="search-box">
+    <span>🔍</span>
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="ابحث عن مقال في الموقع..."
+      aria-label="ابحث عن مقال"
+    >
   </div>
-
-<div class="card card-article">
-  <h3>💰 الربح من الذكاء الاصطناعي 2026</h3>
-  <p>دليل شامل للمبتدئين لتحقيق دخل حقيقي باستخدام أدوات الذكاء الاصطناعي، مع مقارنة منصات العمل الحر والجوانب القانونية والضريبية.</p>
-  <a href="article21.html" class="btn">قراءة المقال</a>
 </div>
 
-<div class="card card-article">
-  <h3>🗓️ خطة 8 أسابيع لتعلم الذكاء الاصطناعي</h3>
-  <p>خطة تعلم مفصّلة أسبوعًا بأسبوع، من أساسيات Python إلى بناء أول مشروع تطبيقي موثّق.</p>
-  <a href="article20.html" class="btn">قراءة المقال</a>
-</div>
+<!-- آخر التحديثات -->
+<section id="latest">
+  <div class="container">
+    <div class="section-heading">
+      <h2>✨ أحدث المحتويات</h2>
+      <p>ابدأ رحلتك مع أحدث الأدلة والمقالات التعليمية.</p>
+    </div>
 
-<div class="card card-article">
-  <h3>🌱 كيف تبدأ تعلم الذكاء الاصطناعي من الصفر في 2026؟</h3>
-  <p>
-    دليل شامل للمبتدئين يشرح خطوات تعلم الذكاء الاصطناعي من الصفر، وأفضل المهارات والأدوات التي تحتاجها للانطلاق في هذا المجال.
-  </p>
-  <a href="article19.html" class="btn">قراءة المقال</a>
-</div>
+    <div class="cards-grid">
 
-</section>
+      <article class="card card-news">
+        <h3>📰 أخبار الذكاء الاصطناعي</h3>
+        <p>
+          تابع أحدث أخبار وتقنيات الذكاء الاصطناعي
+          والتطورات الجديدة في هذا المجال.
+        </p>
+        <a href="news.html" class="btn">عرض الأخبار</a>
+      </article>
 
-<section>
+      <article class="card card-article article-card">
+        <h3>🧭 منهج شامل لتعلم أساسيات الذكاء الاصطناعي من الصفر</h3>
+        <p>
+          دليل عملي مقسّم إلى 4 مراحل واضحة،
+          مع الكورسات والكتب والمقالات المناسبة لكل مستوى.
+        </p>
+        <a href="article22.html" class="btn">قراءة المقال</a>
+      </article>
 
-<h2>🧰 أدواتنا الخاصة</h2>
+      <article class="card card-article article-card">
+        <h3>💰 الربح من الذكاء الاصطناعي 2026</h3>
+        <p>
+          دليل للمبتدئين حول طرق الاستفادة من أدوات الذكاء الاصطناعي
+          والعمل عبر الإنترنت.
+        </p>
+        <a href="article21.html" class="btn">قراءة المقال</a>
+      </article>
 
-<div class="card">
-<h3>⚡ مولد البرومبت (Prompt Generator)</h3>
-<p>حوّل فكرتك إلى برومبت احترافي منظم وجاهز للاستخدام مع أي أداة ذكاء اصطناعي.</p>
-<a href="prompt-generator.html" class="btn">جرّب المولد</a>
-</div>
+      <article class="card card-article article-card">
+        <h3>🗓️ خطة 8 أسابيع لتعلم الذكاء الاصطناعي</h3>
+        <p>
+          خطة تعلم مفصّلة من أساسيات البرمجة
+          إلى بناء أول مشروع تطبيقي.
+        </p>
+        <a href="article20.html" class="btn">قراءة المقال</a>
+      </article>
 
-<div class="card">
-<h3>📚 مكتبة البرومبتات (Prompt Library)</h3>
-<p>مجموعة جاهزة من البرومبتات للتسويق والسوشال ميديا وتوليد الفيديو وكتابة المقالات.</p>
-<a href="prompt-library.html" class="btn">تصفّح المكتبة</a>
-</div>
-  
-<div class="card">
-<h3>🎨 مولّد الصور بالذكاء الاصطناعي</h3>
-<p>حوّل وصفك النصي إلى صور إبداعية مباشرة داخل موقع عالم الذكاء الاصطناعي.</p>
-<a href="image-generator.html" class="btn">أنشئ صورتك الآن</a>
-</div>
-
-
-<div class="card">
-<h3>🧩 دليل أدوات الذكاء الاصطناعي</h3>
-<p>قارن بين أفضل أدوات الذكاء الاصطناعي المصنفة حسب الاستخدام، مع أداة عداد كلمات مدمجة.</p>
-<a href="tools.html" class="btn">استكشف الأدوات</a>
-</div>
-
-</section>
-
-<section>
-
-<h2>🛠️ أدوات الذكاء الاصطناعي الخارجية</h2>
-
-<div class="card card-tool">
-<h3>🤖 ChatGPT</h3>
-<p>يساعدك في الكتابة، البرمجة، الترجمة، والإجابة عن الأسئلة.</p>
-<a href="https://chatgpt.com" target="_blank" rel="noopener" class="btn">افتح ChatGPT</a>
-</div>
-
-<div class="card card-tool">
-<h3>💎 Gemini</h3>
-<p>مساعد Google للبحث والإبداع وإنشاء المحتوى.</p>
-<a href="https://gemini.google.com" target="_blank" rel="noopener" class="btn">افتح Gemini</a>
-</div>
-
-<div class="card card-tool">
-<h3>🧠 Claude</h3>
-<p>مساعد ذكي للكتابة والتحليل والبرمجة.</p>
-<a href="https://claude.ai" target="_blank" rel="noopener" class="btn">افتح Claude</a>
-</div>
-
-<div class="card card-tool">
-<h3>🔎 Perplexity</h3>
-<p>محرك بحث ذكي يقدم إجابات مع مصادر موثوقة.</p>
-<a href="https://www.perplexity.ai" target="_blank" rel="noopener" class="btn">افتح Perplexity</a>
-</div>
-
-<div class="card card-tool">
-<h3>🎨 Canva AI</h3>
-<p>أدوات تصميم مدعومة بالذكاء الاصطناعي لإنشاء صور ومنشورات احترافية دون خبرة سابقة.</p>
-<a href="https://www.canva.com/ai/" target="_blank" rel="noopener" class="btn">افتح Canva AI</a>
-</div>
-
-<div class="card card-tool">
-<h3>🖥️ Microsoft Copilot</h3>
-<p>مساعد ذكي مدمج مع Word وExcel وPowerPoint لتسريع الكتابة وتحليل البيانات.</p>
-<a href="https://copilot.microsoft.com" target="_blank" rel="noopener" class="btn">افتح Copilot</a>
-</div>
-
-<div class="card card-tool">
-<h3>🖼️ Leonardo AI</h3>
-<p>أداة قوية ومجانية لتوليد صور احترافية من الأوامر النصية.</p>
-<a href="https://leonardo.ai" target="_blank" rel="noopener" class="btn">افتح Leonardo AI</a>
-</div>
-
-<div class="card card-tool">
-<h3>📝 Notion AI</h3>
-<p>يساعد في تنظيم الملاحظات وإدارة المشاريع وتلخيص الاجتماعات.</p>
-<a href="https://www.notion.so/product/ai" target="_blank" rel="noopener" class="btn">افتح Notion AI</a>
-</div>
-
-<div class="card card-tool">
-<h3>💻 DeepSeek</h3>
-<p>نموذج قوي ومجاني بسخاء، مناسب بشكل خاص للبرمجة والرياضيات وتحليل البيانات.</p>
-<a href="https://www.deepseek.com" target="_blank" rel="noopener" class="btn">افتح DeepSeek</a>
-</div>
-
-<div class="card card-tool">
-<h3>🎬 CapCut AI</h3>
-<p>تحرير فيديو ذكي مع مؤثرات ونصوص تلقائية، مثالي لصناع محتوى تيك توك ويوتيوب.</p>
-<a href="https://www.capcut.com" target="_blank" rel="noopener" class="btn">افتح CapCut AI</a>
-</div>
-
-</section>
-
-<section>
-
-<h2>📚 مقالات الذكاء الاصطناعي</h2>
-
-<div class="card card-article">
-<h3>📖 ما هو الذكاء الاصطناعي؟</h3>
-<p>تعرف على مفهوم الذكاء الاصطناعي وكيف يعمل وأهم استخداماته.</p>
-<a href="article1.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>📜 تاريخ الذكاء الاصطناعي</h3>
-<p>تعرف على نشأة الذكاء الاصطناعي وكيف تطور حتى أصبح جزءًا من حياتنا اليومية.</p>
-<a href="article2.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🧠 أنواع الذكاء الاصطناعي</h3>
-<p>تعرف على الأنواع المختلفة للذكاء الاصطناعي واستخدامات كل نوع.</p>
-<a href="article3.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🚀 مستقبل الذكاء الاصطناعي</h3>
-<p>تعرف على أبرز التوقعات حول مستقبل الذكاء الاصطناعي وتأثيره على حياتنا.</p>
-<a href="article4.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🎓 الذكاء الاصطناعي في التعليم</h3>
-<p>اكتشف كيف يساعد الذكاء الاصطناعي الطلاب والمعلمين في تحسين العملية التعليمية.</p>
-<a href="article5.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🏥 الذكاء الاصطناعي في الطب</h3>
-<p>تعرف على كيفية استخدام الذكاء الاصطناعي في تشخيص الأمراض وتحسين الرعاية الصحية.</p>
-<a href="article6.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>📊 ما هو التعلم الآلي؟</h3>
-<p>تعرف على مفهوم التعلم الآلي وكيف يساعد الأنظمة على التعلم من البيانات.</p>
-<a href="article7.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🧠 الشبكات العصبية الاصطناعية</h3>
-<p>تعرف على مفهوم الشبكات العصبية وكيف تساعد الذكاء الاصطناعي على التعلم.</p>
-<a href="article8.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>⭐ أفضل أدوات الذكاء الاصطناعي</h3>
-<p>تعرف على أشهر أدوات الذكاء الاصطناعي واستخدامات كل منها.</p>
-<a href="article9.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>⚖️ مخاطر الذكاء الاصطناعي وأخلاقياته</h3>
-<p>تعرف على أبرز التحديات الأخلاقية والمخاطر المرتبطة باستخدام الذكاء الاصطناعي.</p>
-<a href="article10.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🤖 ما هو ChatGPT؟</h3>
-<p>دليل شامل يشرح ChatGPT، وكيف يعمل، وأهم استخداماته ومميزاته.</p>
-<a href="article11.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🏛️ الذكاء الاصطناعي في التعليم العالي والجامعات</h3>
-<p>دليل عملي لكيفية تبني الجامعات للذكاء الاصطناعي: الإرشاد الأكاديمي الاستباقي، دعم البحث العلمي، والنزاهة الأكاديمية.</p>
-<a href="article12.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🏦 الذكاء الاصطناعي في حماية البنوك والمؤسسات المالية</h3>
-<p>كيف تستخدم البنوك الذكاء الاصطناعي لمكافحة الاحتيال المصرفي وحماية البنية التحتية الحيوية.</p>
-<a href="article13.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>⌚ الرعاية الصحية عن بُعد والجراحة الروبوتية</h3>
-<p>الأجهزة القابلة للارتداء، المراقبة الصحية المنزلية، والجراحة الروبوتية الموجّهة بالذكاء الاصطناعي.</p>
-<a href="article14.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>💼 الذكاء الاصطناعي وسوق العمل</h3>
-<p>تعرف على تأثير الذكاء الاصطناعي على الوظائف وسوق العمل في المستقبل.</p>
-<a href="article15.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🧬 الطب الوقائي والتنبؤي بالذكاء الاصطناعي</h3>
-<p>كيف يتوقع الذكاء الاصطناعي احتمالية الإصابة بمرض قبل ظهوره، عبر تحليل الجينوم الشخصي.</p>
-<a href="article16.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🛡️ الذكاء الاصطناعي والأمن السيبراني</h3>
-<p>تعرف على العلاقة بين الذكاء الاصطناعي والأمن السيبراني وكيفية حماية الأنظمة.</p>
-<a href="article17.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🆓 أفضل 10 أدوات ذكاء اصطناعي مجانية في 2026</h3>
-<p>اكتشف أفضل أدوات الذكاء الاصطناعي المجانية، بما في ذلك ChatGPT وGemini وClaude وPerplexity وDeepSeek، مع توضيح حدود كل نسخة مجانية.</p>
-<a href="article18.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🌱 كيف تبدأ تعلم الذكاء الاصطناعي من الصفر؟</h3>
-<p>دليل شامل للمبتدئين لتعلم الذكاء الاصطناعي، يشمل المهارات المطلوبة وخطة تعلم عملية.</p>
-<a href="article19.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>🗓️ خطة 8 أسابيع لتعلم الذكاء الاصطناعي</h3>
-<p>خطة تعلم مفصّلة ومكثفة، من أساسيات البرمجة إلى بناء أول مشروع تطبيقي موثّق على GitHub.</p>
-<a href="article20.html" class="btn">قراءة المقال</a>
-</div>
-
-<div class="card card-article">
-<h3>💰 الربح من الذكاء الاصطناعي 2026</h3>
-<p>دليل شامل للمبتدئين لتحقيق دخل حقيقي عبر الإنترنت باستخدام أدوات الذكاء الاصطناعي.</p>
-<a href="article21.html" class="btn">قراءة المقال</a>
-</div>
-
-  <div class="card card-article">
-  <h3>🧭 منهج شامل لتعلم أساسيات الذكاء الاصطناعي من الصفر</h3>
-  <p>دليل عملي مقسّم إلى 4 مراحل واضحة، مع أفضل الكورسات، فيديوهات يوتيوب، كتب ومقالات لكل مستوى.</p>
-  <a href="article22.html" class="btn">قراءة المقال</a>
+    </div>
   </div>
-
-  
 </section>
 
-  <div style="margin-top:20px;padding:20px;border:1px solid #ddd;border-radius:10px;background:#f9f9f9;text-align:center;">
+<!-- أدوات الموقع -->
+<section id="tools" class="tools-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2>🧰 أدوات عالم الذكاء الاصطناعي</h2>
+      <p>أدوات عملية تساعدك على تحويل أفكارك إلى نتائج.</p>
+    </div>
 
-<h2>📩 تواصل معنا</h2>
+    <div class="cards-grid">
 
-<p>
-إذا كان لديك أي سؤال أو اقتراح أو ترغب في التعاون معنا، يسعدنا التواصل معك.
-</p>
+      <article class="card card-tool">
+        <h3>⚡ مولد البرومبتات</h3>
+        <p>
+          حوّل فكرتك إلى برومبت احترافي منظم
+          وجاهز للاستخدام مع أدوات الذكاء الاصطناعي.
+        </p>
+        <a href="prompt-generator.html" class="btn btn-green">جرّب المولد</a>
+      </article>
 
-<p>
-📧
-<a href="mailto:Abdelazizlimour26@gmail.com">
-Abdelazizlimour26@gmail.com
-</a>
-</p>
+      <article class="card card-tool">
+        <h3>📚 مكتبة البرومبتات</h3>
+        <p>
+          اكتشف مجموعة من البرومبتات الجاهزة
+          للتسويق وكتابة المقالات وصناعة المحتوى.
+        </p>
+        <a href="prompt-library.html" class="btn btn-green">تصفّح المكتبة</a>
+      </article>
 
-<p>
-💬
-<a href="https://wa.me/212642169808" target="_blank" rel="noopener">
-راسلنا عبر واتساب
-</a>
-</p>
+      <article class="card card-tool">
+        <h3>🎨 مولّد الصور بالذكاء الاصطناعي</h3>
+        <p>
+          حوّل وصفك النصي إلى صور إبداعية
+          مباشرة داخل موقعنا.
+        </p>
+        <a href="image-generator.html" class="btn btn-green">أنشئ صورتك</a>
+      </article>
 
+      <article class="card card-tool">
+        <h3>🧩 دليل أدوات الذكاء الاصطناعي</h3>
+        <p>
+          تعرّف على أدوات الذكاء الاصطناعي
+          المصنفة حسب الاستخدام.
+        </p>
+        <a href="tools.html" class="btn btn-green">استكشف الأدوات</a>
+      </article>
+
+    </div>
   </div>
+</section>
+
+<!-- الأدوات الخارجية -->
+<section class="external-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2>🌍 أدوات ذكاء اصطناعي مفيدة</h2>
+      <p>اكتشف بعض أشهر المنصات والخدمات في عالم AI.</p>
+    </div>
+
+    <div class="cards-grid">
+
+      <article class="card card-tool">
+        <h3>🤖 ChatGPT</h3>
+        <p>مساعد ذكي للكتابة والبرمجة والترجمة والإجابة عن الأسئلة.</p>
+        <a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح ChatGPT</a>
+      </article>
+
+      <article class="card card-tool">
+        <h3>💎 Gemini</h3>
+        <p>مساعد Google للبحث والإبداع وإنشاء المحتوى.</p>
+        <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح Gemini</a>
+      </article>
+
+      <article class="card card-tool">
+        <h3>🧠 Claude</h3>
+        <p>مساعد ذكي للكتابة والتحليل والبرمجة.</p>
+        <a href="https://claude.ai" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح Claude</a>
+      </article>
+
+      <article class="card card-tool">
+        <h3>🔎 Perplexity</h3>
+        <p>محرك بحث ذكي يقدم إجابات مدعومة بالمصادر.</p>
+        <a href="https://www.perplexity.ai" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح Perplexity</a>
+      </article>
+
+      <article class="card card-tool">
+        <h3>🎨 Canva AI</h3>
+        <p>أدوات تصميم تساعد على إنشاء الصور والمنشورات.</p>
+        <a href="https://www.canva.com/ai/" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح Canva AI</a>
+      </article>
+
+      <article class="card card-tool">
+        <h3>🖥️ Microsoft Copilot</h3>
+        <p>مساعد ذكي للكتابة والعمل والإنتاجية.</p>
+        <a href="https://copilot.microsoft.com" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح Copilot</a>
+      </article>
+
+      <article class="card card-tool">
+        <h3>🖼️ Leonardo AI</h3>
+        <p>منصة لإنشاء الصور والتصاميم بالذكاء الاصطناعي.</p>
+        <a href="https://leonardo.ai" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح Leonardo AI</a>
+      </article>
+
+      <article class="card card-tool">
+        <h3>📝 Notion AI</h3>
+        <p>أدوات ذكية لتنظيم الملاحظات وإدارة المشاريع.</p>
+        <a href="https://www.notion.so/product/ai" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح Notion AI</a>
+      </article>
+
+      <article class="card card-tool">
+        <h3>💻 DeepSeek</h3>
+        <p>مساعد ذكي للبرمجة والرياضيات وتحليل البيانات.</p>
+        <a href="https://www.deepseek.com" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح DeepSeek</a>
+      </article>
+
+      <article class="card card-tool">
+        <h3>🎬 CapCut AI</h3>
+        <p>أدوات لتحرير الفيديو وإضافة النصوص والمؤثرات.</p>
+        <a href="https://www.capcut.com" target="_blank" rel="noopener noreferrer" class="btn btn-green">افتح CapCut AI</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- مكتبة المقالات -->
+<section id="articles" class="articles-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2>📚 مكتبة مقالات الذكاء الاصطناعي</h2>
+      <p>تعلّم المفاهيم والتطبيقات من خلال أدلة ومقالات باللغة العربية.</p>
+    </div>
+
+    <div class="cards-grid" id="articleGrid">
+
+      <article class="card card-article article-card">
+        <h3>📖 ما هو الذكاء الاصطناعي؟</h3>
+        <p>تعرف على مفهوم الذكاء الاصطناعي وكيف يعمل وأهم استخداماته.</p>
+        <a href="article1.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>📜 تاريخ الذكاء الاصطناعي</h3>
+        <p>تعرف على نشأة الذكاء الاصطناعي وكيف تطور عبر السنوات.</p>
+        <a href="article2.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🧠 أنواع الذكاء الاصطناعي</h3>
+        <p>تعرف على الأنواع المختلفة للذكاء الاصطناعي واستخدامات كل نوع.</p>
+        <a href="article3.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🚀 مستقبل الذكاء الاصطناعي</h3>
+        <p>تعرف على أبرز التوقعات حول مستقبل الذكاء الاصطناعي.</p>
+        <a href="article4.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🎓 الذكاء الاصطناعي في التعليم</h3>
+        <p>اكتشف كيف يساعد الذكاء الاصطناعي الطلاب والمعلمين.</p>
+        <a href="article5.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🏥 الذكاء الاصطناعي في الطب</h3>
+        <p>تعرف على استخدام الذكاء الاصطناعي في الرعاية الصحية.</p>
+        <a href="article6.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>📊 ما هو التعلم الآلي؟</h3>
+        <p>تعرف على مفهوم التعلم الآلي وكيف تتعلم الأنظمة من البيانات.</p>
+        <a href="article7.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🧠 الشبكات العصبية الاصطناعية</h3>
+        <p>تعرف على الشبكات العصبية ودورها في تعلم الآلة.</p>
+        <a href="article8.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>⭐ أفضل أدوات الذكاء الاصطناعي</h3>
+        <p>تعرف على أشهر أدوات الذكاء الاصطناعي واستخداماتها.</p>
+        <a href="article9.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>⚖️ مخاطر الذكاء الاصطناعي وأخلاقياته</h3>
+        <p>تعرف على التحديات الأخلاقية والمخاطر المرتبطة بالذكاء الاصطناعي.</p>
+        <a href="article10.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🤖 ما هو ChatGPT؟</h3>
+        <p>دليل يشرح ChatGPT وكيف يعمل وأهم استخداماته.</p>
+        <a href="article11.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🏛️ الذكاء الاصطناعي في التعليم العالي والجامعات</h3>
+        <p>دليل حول استخدام الذكاء الاصطناعي في الجامعات والبحث العلمي.</p>
+        <a href="article12.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🏦 الذكاء الاصطناعي في حماية البنوك</h3>
+        <p>كيف تستخدم المؤسسات المالية الذكاء الاصطناعي لمكافحة الاحتيال.</p>
+        <a href="article13.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>⌚ الرعاية الصحية عن بُعد والجراحة الروبوتية</h3>
+        <p>تعرف على الأجهزة الصحية والمراقبة المنزلية والجراحة الروبوتية.</p>
+        <a href="article14.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>💼 الذكاء الاصطناعي وسوق العمل</h3>
+        <p>تعرف على تأثير الذكاء الاصطناعي على الوظائف وسوق العمل.</p>
+        <a href="article15.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🧬 الطب الوقائي والتنبؤي بالذكاء الاصطناعي</h3>
+        <p>كيف تساعد الأنظمة الذكية في تحليل البيانات والتنبؤ بالمخاطر الصحية.</p>
+        <a href="article16.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🛡️ الذكاء الاصطناعي والأمن السيبراني</h3>
+        <p>تعرف على العلاقة بين الذكاء الاصطناعي والأمن السيبراني وحماية الأنظمة.</p>
+        <a href="article17.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🆓 أفضل 10 أدوات ذكاء اصطناعي مجانية في 2026</h3>
+        <p>اكتشف أدوات الذكاء الاصطناعي المجانية وحدود استخداماتها.</p>
+        <a href="article18.html" class="btn">قراءة المقال</a>
+      </article>
+
+      <article class="card card-article article-card">
+        <h3>🌱 كيف تبدأ تعلم الذكاء الاصطناعي من الصفر؟</h3>
+        <p>دليل للمبتدئين يشمل المهارات المطلوبة وخطة تعلم عملية.</p>
+        <a href="article19.html" class="btn">قراءة المقال</a>
+      </article>
+
+    </div>
+
+    <div id="noResults">
+      لا توجد مقالات تطابق عبارة البحث. جرّب كلمات أخرى.
+    </div>
+  </div>
+</section>
+
+<!-- التواصل -->
+<div class="container" id="contact">
+  <div class="contact-box">
+    <h2>📩 تواصل معنا</h2>
+    <p>
+      هل لديك سؤال أو اقتراح أو ترغب في التعاون معنا؟
+      يسعدنا التواصل معك.
+    </p>
+
+    <div class="contact-links">
+      <a href="mailto:Abdelazizlimour26@gmail.com">
+        📧 البريد الإلكتروني
+      </a>
+
+      <a href="https://wa.me/212642169808" target="_blank" rel="noopener noreferrer">
+        💬 واتساب
+      </a>
+
+      <a href="https://www.youtube.com/@yimour-ai" target="_blank" rel="noopener noreferrer">
+        ▶️ قناتنا على يوتيوب
+      </a>
+    </div>
+  </div>
+</div>
 
 </main>
 
 <footer>
-<p>جميع الحقوق محفوظة © 2026 عالم الذكاء الاصطناعي</p>
+  <p>جميع الحقوق محفوظة © 2026 عالم الذكاء الاصطناعي</p>
+  <p>محتوى عربي للتعلم واكتشاف تقنيات الذكاء الاصطناعي.</p>
+  <p>تم تصميم الموقع بواسطة Abdelaziz</p>
 
-<p>تم تصميم الموقع بواسطة Abdelaziz</p>
-
-<p>
-<a href="about.html">من نحن</a> |
-<a href="privacy.html">سياسة الخصوصية</a> |
-<a href="terms.html">شروط الاستخدام</a> |
-<a href="contact.html">اتصل بنا</a> |
-<a href="disclaimer.html">إخلاء المسؤولية</a>
-</p>
+  <p>
+    <a href="about.html">من نحن</a> |
+    <a href="privacy.html">سياسة الخصوصية</a> |
+    <a href="terms.html">شروط الاستخدام</a> |
+    <a href="contact.html">اتصل بنا</a> |
+    <a href="disclaimer.html">إخلاء المسؤولية</a>
+  </p>
 </footer>
 
-<button id="topBtn" title="العودة إلى الأعلى">⬆</button>
+<button id="topBtn" title="العودة إلى الأعلى" aria-label="العودة إلى الأعلى">⬆</button>
 
 <script>
-const searchInput=document.getElementById("searchInput");
-const cards=document.querySelectorAll(".card");
+/* البحث في المقالات فقط */
+const searchInput = document.getElementById("searchInput");
+const articleCards = document.querySelectorAll(".article-card");
+const noResults = document.getElementById("noResults");
 
-searchInput.addEventListener("keyup",function(){
-const value=this.value.toLowerCase();
+searchInput.addEventListener("input", function () {
+  const value = this.value.trim().toLowerCase();
+  let visibleCount = 0;
 
-cards.forEach(card=>{
-card.style.display=card.textContent.toLowerCase().includes(value)
-?"block":"none";
+  articleCards.forEach(function (card) {
+    const text = card.textContent.toLowerCase();
+    const matches = text.includes(value);
+
+    card.style.display = matches ? "flex" : "none";
+
+    if (matches) {
+      visibleCount++;
+    }
+  });
+
+  noResults.style.display =
+    value !== "" && visibleCount === 0 ? "block" : "none";
 });
+
+/* زر العودة إلى الأعلى */
+const topBtn = document.getElementById("topBtn");
+
+window.addEventListener("scroll", function () {
+  topBtn.style.display =
+    document.documentElement.scrollTop > 300 ? "block" : "none";
 });
 
-const topBtn=document.getElementById("topBtn");
-
-window.onscroll=function(){
-topBtn.style.display=
-(document.documentElement.scrollTop>300)?"block":"none";
-};
-
-topBtn.onclick=function(){
-window.scrollTo({top:0,behavior:"smooth"});
-};
+topBtn.addEventListener("click", function () {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+});
 </script>
 
 <script src="translation-loader.js"></script>
 <script src="accessibility-loader.js"></script>
+
 </body>
 </html>
